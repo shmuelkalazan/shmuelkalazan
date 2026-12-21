@@ -4,7 +4,7 @@
 
 I'm a Software Developer passionate about building software, solving complex problems, and continuously learning new technologies.
 
-I have 2 years of hands-on experience developing and maintaining production applications, working on backend and frontend systems, and contributing to software architecture and technical decisions.
+I have more than 2 years of hands-on experience developing and maintaining production applications, working on backend and frontend systems, and contributing to software architecture and technical decisions.
 
 - 💻 Focused on building reliable and scalable applications.
 - 🚀 Interested in backend development, system design, and AI engineering.
